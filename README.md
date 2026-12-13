@@ -44,4 +44,5 @@ Repositori ini berisi hasil pengerjaan Tugas Pendahuluan Praktikum Pemrograman W
 
 #### 5. Hasil Implementasi MVC & Session Laravel
 <img width="930" height="686" alt="Screenshot 2026-12-13 202847" src="https://github.com/user-attachments/assets/b84f88b4-53cc-43d5-8a43-76d42691c91c" />
+<img width="930" height="686" alt="Screenshot 2026-12-13 204221" src="https://github.com/user-attachments/assets/b2f8ad5d-2208-492a-abd4-36dd7804de2b" />
 
