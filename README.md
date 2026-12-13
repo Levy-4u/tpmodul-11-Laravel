@@ -1,4 +1,4 @@
-# Tugas Pendahuluan Pemrograman Web - Laravel (Modul 11 & 12)
+# Tugas Pendahuluan Pemrograman Web - Laravel (Modul 11)
 
 Repositori ini berisi hasil pengerjaan Tugas Pendahuluan Praktikum Pemrograman Web menggunakan framework **Laravel**.
 
@@ -35,29 +35,13 @@ Repositori ini berisi hasil pengerjaan Tugas Pendahuluan Praktikum Pemrograman W
 
 #### 4. Tahapan Pembuatan Project Laravel
 * **Proses Instalasi Project (`composer create-project`)**
-  ![Instalasi Laravel](link-atau-path-gambar-1.png)
+<img width="862" height="464" alt="Screenshot 2026-12-13 201402" src="https://github.com/user-attachments/assets/c72d3ec2-b849-411f-869c-c09b9e2fc019" />
+<img width="845" height="686" alt="Screenshot 2026-12-13 201947" src="https://github.com/user-attachments/assets/ec75f908-1f2a-4056-91b8-2878431b48fc" />
 
 * **Menjalankan Server Lokal (`php artisan serve`) & Halaman Awal**
-  ![Halaman Awal Laravel](link-atau-path-gambar-2.png)
+<img width="845" height="686" alt="Screenshot 2026-12-13 202300" src="https://github.com/user-attachments/assets/e8e4078b-b569-4585-b84f-bbb223aa8e46" />
+<img width="930" height="686" alt="Screenshot 2026-12-13 204055" src="https://github.com/user-attachments/assets/d641777a-57f0-45b5-b9ea-eae5dc616f9c" />
 
 #### 5. Hasil Implementasi MVC & Session Laravel
-* **Halaman Form Input Nama & NIM**
-  ![Form Input Mahasiswa](link-atau-path-gambar-3.png)
-
-* **Halaman Tampilan Data dari Session**
-  ![Hasil Session Mahasiswa](link-atau-path-gambar-4.png)
-
----
-
-## 📌 Modul 12: Laravel Database 1 (CRUD Pegawai)
-
-### 📸 Dokumentasi Hasil Running (Modul 12)
-* **Struktur Tabel `pegawais` di phpMyAdmin (`list-pegawai`)**
-  ![Tabel Pegawai phpMyAdmin](link-atau-path-gambar-5.png)
-
-* **Halaman Utama (Daftar Karyawan)**
-  ![Halaman Utama Pegawai](link-atau-path-gambar-6.png)
-
-* **Halaman Tambah Karyawan Baru**
-  ![Halaman Tambah Pegawai](link-atau-path-gambar-7.png)
+<img width="930" height="686" alt="Screenshot 2026-12-13 202847" src="https://github.com/user-attachments/assets/b84f88b4-53cc-43d5-8a43-76d42691c91c" />
 
