@@ -1,58 +1,63 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Tugas Pendahuluan Pemrograman Web - Laravel (Modul 11 & 12)
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Repositori ini berisi hasil pengerjaan Tugas Pendahuluan Praktikum Pemrograman Web menggunakan framework **Laravel**.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 📌 Modul 11: Laravel (Konsep MVC & Session)
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### Jawaban Soal Teori
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+#### 1. Apa itu Framework Laravel?
+**Laravel** adalah *framework* pengembangan aplikasi web berbasis bahasa pemrograman **PHP** yang bersifat *open-source* dan menerapkan pola arsitektur **MVC (Model-View-Controller)**. Laravel dirancang dengan sintaks yang ekspresif dan elegan untuk mempermudah proses pengembangan web modern melalui berbagai fitur bawaan seperti *routing*, manajemen *session*, autentikasi, *templating engine* (Blade), dan *database migration*.
 
-## Learning Laravel
+#### 2. Istilah yang Sering Ditemui pada Framework Laravel
+* **MVC (Model-View-Controller):** Pola arsitektur yang memisahkan logika pengolahan data (*Model*), antarmuka pengguna (*View*), dan pengendali alur aplikasi (*Controller*).
+* **Routing:** Mekanisme untuk memetakan URL permintaan pengguna ke *Controller* atau *View* tertentu (dikonfigurasi pada `routes/web.php`).
+* **Blade:** *Templating engine* bawaan Laravel untuk menulis tampilan HTML yang dinamis dengan sintaks PHP yang ringkas (`.blade.php`).
+* **Artisan:** Antarmuka baris perintah (*Command Line Interface* / CLI) bawaan Laravel untuk membantu tugas pengembangan seperti membuat *controller*, *model*, *migration*, dan menjalankan server lokal.
+* **Eloquent ORM:** Fitur pemetaan objek-relasional yang mempermudah interaksi dengan tabel database menggunakan model PHP tanpa harus menulis kueri SQL mentah.
+* **Migration:** Sistem kontrol versi (*version control*) untuk skema database yang memungkinkan pembuatan dan perubahan struktur tabel melalui kode PHP.
+* **Middleware:** Lapisan penyaring (*filter*) yang memproses permintaan HTTP sebelum masuk ke logika aplikasi (misalnya untuk validasi *session* atau proteksi CSRF).
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+#### 3. Apa itu Session pada Laravel dan Cara Kerjanya?
+**Session** adalah mekanisme penyimpanan data sementara di sisi server untuk menyimpan informasi pengguna selama berinteraksi dengan aplikasi web, mengingat protokol HTTP bersifat *stateless* (tidak menyimpan riwayat permintaan sebelumnya).
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+**Cara Kerja Session:**
+1. Ketika pengguna mengakses aplikasi, server membuat **Session ID** unik dan menyimpan datanya di sisi server (pada *driver* seperti `file`, `database`, atau `cookie`).
+2. Server mengirimkan Session ID tersebut ke browser pengguna melalui **cookie** (`laravel_session`).
+3. Pada setiap *request* berikutnya, browser mengirimkan kembali cookie berisi Session ID ke server.
+4. Laravel mencocokkan Session ID tersebut dengan data yang tersimpan di server sehingga data (seperti Nama dan NIM) tetap dikenali antarhalaman.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+---
 
-## Agentic Development
+### 📸 Dokumentasi Tahapan & Hasil Running (Modul 11)
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+#### 4. Tahapan Pembuatan Project Laravel
+* **Proses Instalasi Project (`composer create-project`)**
+  ![Instalasi Laravel](link-atau-path-gambar-1.png)
 
-```bash
-composer require laravel/boost --dev
+* **Menjalankan Server Lokal (`php artisan serve`) & Halaman Awal**
+  ![Halaman Awal Laravel](link-atau-path-gambar-2.png)
 
-php artisan boost:install
-```
+#### 5. Hasil Implementasi MVC & Session Laravel
+* **Halaman Form Input Nama & NIM**
+  ![Form Input Mahasiswa](link-atau-path-gambar-3.png)
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+* **Halaman Tampilan Data dari Session**
+  ![Hasil Session Mahasiswa](link-atau-path-gambar-4.png)
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 📌 Modul 12: Laravel Database 1 (CRUD Pegawai)
 
-## Code of Conduct
+### 📸 Dokumentasi Hasil Running (Modul 12)
+* **Struktur Tabel `pegawais` di phpMyAdmin (`list-pegawai`)**
+  ![Tabel Pegawai phpMyAdmin](link-atau-path-gambar-5.png)
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+* **Halaman Utama (Daftar Karyawan)**
+  ![Halaman Utama Pegawai](link-atau-path-gambar-6.png)
 
-## Security Vulnerabilities
+* **Halaman Tambah Karyawan Baru**
+  ![Halaman Tambah Pegawai](link-atau-path-gambar-7.png)
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
